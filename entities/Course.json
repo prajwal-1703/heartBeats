@@ -1,0 +1,66 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Course title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Course description"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced",
+        "master"
+      ],
+      "description": "Course difficulty level"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Course duration (e.g., 3 months, 6 months)"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "online",
+        "offline",
+        "hybrid"
+      ],
+      "description": "Learning mode"
+    },
+    "price": {
+      "type": "number",
+      "description": "Course price in INR"
+    },
+    "curriculum": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of topics covered"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Course cover image"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "max_students": {
+      "type": "number",
+      "description": "Maximum students per batch"
+    }
+  },
+  "required": [
+    "title",
+    "level",
+    "mode",
+    "price"
+  ]
+}

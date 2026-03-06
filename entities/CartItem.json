@@ -1,0 +1,35 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "flute_id": {
+      "type": "string",
+      "description": "Reference to Flute"
+    },
+    "flute_name": {
+      "type": "string"
+    },
+    "flute_image": {
+      "type": "string"
+    },
+    "scale": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 1
+    },
+    "session_id": {
+      "type": "string",
+      "description": "For guest users"
+    }
+  },
+  "required": [
+    "flute_id",
+    "price",
+    "quantity"
+  ]
+}

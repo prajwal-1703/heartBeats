@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    /* Dhrupad Gurukul - Spiritual & Classical Theme */
+    --background: 35 25% 97%;
+    --foreground: 25 30% 15%;
+
+    --card: 35 20% 95%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 35 25% 97%;
+    --popover-foreground: 25 30% 15%;
+
+    /* Deep Sandalwood Brown */
+    --primary: 25 35% 28%;
+    --primary-foreground: 40 30% 95%;
+
+    /* Muted Gold */
+    --secondary: 40 45% 75%;
+    --secondary-foreground: 25 30% 15%;
+
+    /* Ivory Cream */
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Sacred Saffron */
+    --accent: 28 85% 55%;
+    --accent-foreground: 35 25% 97%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 25 35% 28%;
+
+    --radius: 0.75rem;
+
+    /* Custom colors */
+    --gold: 40 60% 50%;
+    --saffron: 28 85% 55%;
+    --sandalwood: 25 35% 28%;
+    --cream: 40 30% 95%;
+    --bamboo: 35 40% 65%;
+}
+
+.dark {
+    /* Deep Midnight Blue Dark Mode */
+    --background: 220 30% 10%;
+    --foreground: 35 25% 95%;
+
+    --card: 220 25% 14%;
+    --card-foreground: 35 25% 95%;
+
+    --popover: 220 30% 10%;
+    --popover-foreground: 35 25% 95%;
+
+    --primary: 40 45% 65%;
+    --primary-foreground: 220 30% 10%;
+
+    --secondary: 25 30% 35%;
+    --secondary-foreground: 35 25% 95%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 35 15% 65%;
+
+    --accent: 28 75% 50%;
+    --accent-foreground: 220 30% 10%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 40 45% 65%;
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Outfit', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: 'Philosopher', serif;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary) / 0.5);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary) / 0.7);
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Musical wave animation */
+@keyframes wave {
+
+    0%,
+    100% {
+        transform: scaleY(1);
+    }
+
+    50% {
+        transform: scaleY(1.5);
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes breathe {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.6;
+        transform: scale(1.05);
+    }
+}
+
+@keyframes swara-float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100px) rotate(10deg);
+        opacity: 0;
+    }
+}
+
+.animate-wave {
+    animation: wave 1.5s ease-in-out infinite;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-breathe {
+    animation: breathe 4s ease-in-out infinite;
+}
+
+.animate-swara {
+    animation: swara-float 4s ease-out infinite;
+}
+
+/* Gradient text */
+.text-gradient-gold {
+    background: linear-gradient(135deg, hsl(40 60% 50%), hsl(35 45% 65%), hsl(40 60% 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Decorative patterns */
+.pattern-mandala {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a962' fill-opacity='0.25'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Glass effect */
+.glass {
+    background: hsl(var(--background) / 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Flute hole decoration */
+.flute-hole {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, hsl(var(--primary)), hsl(var(--primary) / 0.7));
+    box-shadow: inset 2px 2px 4px hsl(var(--primary) / 0.5);
+}

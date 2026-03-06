@@ -1,0 +1,43 @@
+{
+  "name": "Testimonial",
+  "type": "object",
+  "properties": {
+    "student_name": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string",
+      "description": "City, Country"
+    },
+    "course_taken": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "video_url": {
+      "type": "string"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "approved": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "student_name",
+    "message",
+    "rating"
+  ]
+}

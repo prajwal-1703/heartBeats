@@ -1,0 +1,74 @@
+{
+  "name": "Flute",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Flute name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "professional",
+        "concert",
+        "u-shaped"
+      ],
+      "description": "Flute category"
+    },
+    "scale": {
+      "type": "string",
+      "description": "Musical scale (e.g., C Natural, G Sharp)"
+    },
+    "material": {
+      "type": "string",
+      "description": "Material used (bamboo type)"
+    },
+    "length": {
+      "type": "string",
+      "description": "Flute length"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in INR"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Product images"
+    },
+    "sound_sample_url": {
+      "type": "string",
+      "description": "Audio sample URL"
+    },
+    "in_stock": {
+      "type": "boolean",
+      "default": true
+    },
+    "stock_quantity": {
+      "type": "number",
+      "default": 0
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_patented": {
+      "type": "boolean",
+      "default": false,
+      "description": "U-shaped patented design"
+    }
+  },
+  "required": [
+    "name",
+    "category",
+    "scale",
+    "price"
+  ]
+}

@@ -1,0 +1,78 @@
+﻿
+> base44-app@0.0.0 build
+> vite build
+
+node.exe : [31mΓ£ù[39m 
+Build failed in 913ms
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\Us
+ers\Prajwal\AppData\Roamin 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([31mΓ£  
+  ù[39m Build failed in 9   
+ 13ms:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[31merror during build:
+[31m[vite]: Rollup failed 
+to resolve import 
+"@/App.jsx" from "E:/Agency/D
+raupadh/src/main.jsx".
+This is most likely 
+unintended because it can 
+break your application at 
+runtime.
+If you do want to 
+externalize this module 
+explicitly add it to
+`build.rollupOptions.external
+`[31m
+    at viteLog (file:///E:/Ag
+ency/Draupadh/node_modules/vi
+te/dist/node/chunks/dep-D4NMH
+UTW.js:46374:15)
+    at file:///E:/Agency/Drau
+padh/node_modules/vite/dist/n
+ode/chunks/dep-D4NMHUTW.js:46
+432:18
+    at onwarn (file:///E:/Age
+ncy/Draupadh/node_modules/@vi
+tejs/plugin-react/dist/index.
+js:90:7)
+    at file:///E:/Agency/Drau
+padh/node_modules/vite/dist/n
+ode/chunks/dep-D4NMHUTW.js:46
+430:7
+    at onRollupLog (file:///E
+:/Agency/Draupadh/node_module
+s/vite/dist/node/chunks/dep-D
+4NMHUTW.js:46422:5)
+    at onLog (file:///E:/Agen
+cy/Draupadh/node_modules/vite
+/dist/node/chunks/dep-D4NMHUT
+W.js:46072:7)
+    at file:///E:/Agency/Drau
+padh/node_modules/rollup/dist
+/es/shared/node-entry.js:2098
+1:32
+    at Object.logger [as 
+onLog] (file:///E:/Agency/Dra
+upadh/node_modules/rollup/dis
+t/es/shared/node-entry.js:229
+68:9)
+    at ModuleLoader.handleInv
+alidResolvedId (file:///E:/Ag
+ency/Draupadh/node_modules/ro
+llup/dist/es/shared/node-entr
+y.js:21712:26)
+    at file:///E:/Agency/Drau
+padh/node_modules/rollup/dist
+/es/shared/node-entry.js:2167
+0:26[39m

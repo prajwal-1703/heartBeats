@@ -1,0 +1,55 @@
+{
+  "name": "BlogPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "excerpt": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string",
+      "description": "Full blog content in markdown"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "dhrupad-history",
+        "ragas",
+        "techniques",
+        "philosophy",
+        "instruments",
+        "performances"
+      ]
+    },
+    "cover_image": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    },
+    "read_time": {
+      "type": "number",
+      "description": "Minutes to read"
+    },
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "title",
+    "content",
+    "category"
+  ]
+}
